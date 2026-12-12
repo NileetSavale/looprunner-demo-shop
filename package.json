@@ -1,0 +1,8 @@
+{
+  "name": "looprunner-demo-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny shop checkout with real bugs, for trying Loop Runner from Jira.",
+  "type": "module",
+  "scripts": { "test": "node --test" }
+}
