@@ -1,5 +1,7 @@
 // Checkout math for a small online shop. Money is in cents (integers) everywhere.
 
+import { roundCents } from "./money.js";
+
 export const FREE_SHIPPING_FROM = 5000;  // orders of $50.00 or more ship free
 export const SHIPPING = 599;
 
@@ -19,7 +21,7 @@ export function shipping(afterDiscountCents) {
 
 // Sales tax applies to the discounted goods, not to shipping
 export function tax(afterDiscountCents, rate) {
-  return Math.floor(afterDiscountCents * rate);
+  return roundCents(afterDiscountCents * rate);
 }
 
 export function total(items, { coupon, taxRate = 0 } = {}) {
