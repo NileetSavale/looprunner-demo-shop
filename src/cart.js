@@ -16,7 +16,7 @@ export function discount(subtotalCents, coupon) {
 }
 
 export function shipping(afterDiscountCents) {
-  return afterDiscountCents > FREE_SHIPPING_FROM ? 0 : SHIPPING;
+  return afterDiscountCents >= FREE_SHIPPING_FROM ? 0 : SHIPPING;
 }
 
 // Sales tax applies to the discounted goods, not to shipping
