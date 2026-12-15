@@ -6,7 +6,7 @@ export const FREE_SHIPPING_FROM = 5000;  // orders of $50.00 or more ship free
 export const SHIPPING = 599;
 
 export function subtotal(items) {
-  return items.reduce((sum, item) => sum + item.price, 0);
+  return items.reduce((sum, item) => sum + item.price * (item.quantity ?? 1), 0);
 }
 
 // A percentage coupon, e.g. { percent: 10 } for 10% off the subtotal
