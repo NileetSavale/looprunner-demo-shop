@@ -12,7 +12,7 @@ export function subtotal(items) {
 // A percentage coupon, e.g. { percent: 10 } for 10% off the subtotal
 export function discount(subtotalCents, coupon) {
   if (!coupon) return 0;
-  return Math.round(subtotalCents * coupon.percent);
+  return Math.round(subtotalCents * coupon.percent / 100);
 }
 
 export function shipping(afterDiscountCents) {
